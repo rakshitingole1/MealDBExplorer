@@ -5,6 +5,7 @@ TheMealDB Explorer is a modern web application that allows users to **search, br
 Built with **Java Spring Boot backend** and **React frontend**, it provides a responsive and user-friendly interface.
 
 ---
+<img width="1920" height="877" alt="Image" src="https://github.com/user-attachments/assets/cfdb610b-0818-42de-8369-dc99ca59e237" />
 
 ## Key Features
 
