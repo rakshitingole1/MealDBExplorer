@@ -19,7 +19,7 @@ Built with **Java Spring Boot backend** and **React frontend**, it provides a re
 
 ## Tech Stack
 
-- **Backend**: Java 21, Spring Boot, Spring Web, Spring Cache (Redis optional), Maven
+- **Backend**: Java 21, Spring Boot, Spring Web, Spring Cache , Maven
 - **Frontend**: React 18, Vite, React Router, React Query, Axios
 - **API**: TheMealDB public API
 
